@@ -13,7 +13,7 @@ A clean, ultra-fast, and 100% responsive SaaS landing page template built with *
 
 ## 💳 Get the Full Commercial Version
 Want to use this template for unlimited client projects or get the multi-page bundle (Login, Signup, Dashboard)?
-👉 **[Purchase Commercial License ($19)](YOUR_PAYMENT_LINK_HERE)**
+👉 **[Purchase Commercial License ($19)](https://payhip.com/b/OICzN)**
 
 ## 🛠️ How to Use
 1. Download or clone the files.
